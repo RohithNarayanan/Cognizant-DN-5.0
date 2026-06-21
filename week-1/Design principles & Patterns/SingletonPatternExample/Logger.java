@@ -1,0 +1,25 @@
+public class Logger {
+
+    // Static instance of Logger
+    private static Logger instance;
+
+    // Private Constructor
+    private Logger() {
+        System.out.println("Logger Instance Created");
+    }
+
+    // Public method to get instance
+    public static Logger getInstance() {
+
+        if (instance == null) {
+            instance = new Logger();
+        }
+
+        return instance;
+    }
+
+    // Logging Method
+    public void log(String message) {
+        System.out.println("LOG: " + message);
+    }
+}
