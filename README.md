@@ -1,6 +1,6 @@
 # Cognizant Digital Nurture 5.0
 
-This repository contains my solutions and hands-on exercises completed as part of the **Cognizant Digital Nurture 5.0 - Java Angular Track**.
+This repository contains my solutions and hands-on exercises completed as part of the **Cognizant Digital Nurture 5.0 - Java React Track**.
 
 ---
 
